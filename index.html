@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mindful Journal & Chatbot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>My Mind's Map</h1>
+    </header>
+
+    <div class="container">
+        <div id="journal-section" class="app-card">
+            <h2>📝 Daily Reflection</h2>
+            <form id="journal-form">
+                <label for="entry-date">Date:</label>
+                <input type="date" id="entry-date" value="" required><br>
+
+                <label for="entry-text">How are you feeling?</label>
+                <textarea id="entry-text" placeholder="Write about your day..." required></textarea>
+
+                <button type="submit">Save Entry</button>
+            </form>
+
+            <h3>Past Entries</h3>
+            <div id="entries-display">
+                <p class="placeholder">No entries yet. Start writing!</p>
+            </div>
+        </div>
+
+        <div id="chatbot-section" class="app-card">
+            <h2>💬 Mind Helper Chatbot</h2>
+            <div id="chat-messages">
+                <div class="message bot-message">Hello! I'm here to listen. What's on your mind?</div>
+            </div>
+            <form id="chat-form">
+                <input type="text" id="user-input" placeholder="Type your message..." required>
+                <button type="submit">Send</button>
+            </form>
+        </div>
+    </div>
+    
+    <label>Mood Today:</label>
+<div class="mood-selector">
+    <input type="radio" id="mood-great" name="mood" value="Great" required>
+    <label for="mood-great">😊 Great</label>
+
+    <input type="radio" id="mood-good" name="mood" value="Good">
+    <label for="mood-good">🙂 Good</label>
+    
+    <input type="radio" id="mood-neutral" name="mood" value="Neutral">
+    <label for="mood-neutral">😐 Neutral</label>
+
+    <input type="radio" id="mood-bad" name="mood" value="Bad">
+    <label for="mood-bad">🙁 Bad</label>
+
+    <input type="radio" id="mood-terrible" name="mood" value="Terrible">
+    <label for="mood-terrible">😞 Terrible</label>
+</div>
+
+<form id="journal-form">
+    <label for="entry-text" style="margin-top: 15px;">What made you feel this way?</label>
+    <textarea id="entry-text" placeholder="What made you feel this way..." required></textarea>
+
+    <button type="submit">Save Entry</button> 
+
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>

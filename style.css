@@ -1,0 +1,214 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e0f7fa; /* Light Blue/Cyan Background */
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header {
+    margin-bottom: 30px;
+    color: #00796b; /* Dark Teal */
+}
+
+.container {
+    display: flex;
+    gap: 30px;
+    max-width: 1200px;
+    width: 100%;
+}
+
+.app-card {
+    flex: 1;
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 8px 8px 15px #b0bec5, -8px -8px 15px #ffffff; /* Soft UI shadow */
+}
+
+/* --- Journal Styling --- */
+
+#journal-form label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+#journal-form input[type="date"], #journal-form textarea {
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: #f0f4f7;
+}
+
+#journal-form button {
+    background-color: #00796b;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#journal-form button:hover {
+    background-color: #004d40;
+}
+
+.entry-item {
+    padding: 15px;
+    border-left: 5px solid #00796b;
+    background-color: #f9f9f9;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+.entry-item h4 {
+    margin-top: 0;
+    color: #00796b;
+}
+
+/* --- Chatbot Styling --- */
+
+#chat-messages {
+    height: 300px;
+    overflow-y: scroll;
+    padding: 10px;
+    border: 1px solid #cfd8dc;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    background-color: #f7f7f7;
+}
+
+.message {
+    padding: 10px 15px;
+    margin-bottom: 8px;
+    border-radius: 18px;
+    max-width: 75%;
+}
+
+.bot-message {
+    background-color: #c8e6c9; /* Light Green */
+    align-self: flex-start;
+    text-align: left;
+    margin-right: auto;
+}
+
+.user-message {
+    background-color: #b3e5fc; /* Light Blue */
+    align-self: flex-end;
+    text-align: right;
+    margin-left: auto;
+}
+
+#chat-form {
+    display: flex;
+}
+
+#user-input {
+    flex-grow: 1;
+    padding: 10px;
+    border: 1px solid #cfd8dc;
+    border-radius: 8px 0 0 8px;
+}
+
+#chat-form button {
+    background-color: #00796b;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 0 8px 8px 0;
+    cursor: pointer;
+}
+
+/* Add to style.css */
+.mood-selector {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.mood-selector input[type="radio"] {
+    display: none; /* Hide the default radio button */
+}
+
+.mood-selector label {
+    padding: 8px 15px;
+    border: 2px solid #ccc;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-weight: normal; /* Override default label boldness */
+    text-align: center;
+}
+
+/* Style for the selected mood */
+.mood-selector input[type="radio"]:checked + label {
+    background-color: #00796b; /* Accent color when selected */
+    color: white;
+    border-color: #004d40;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* Update entry display to show mood */
+.entry-item h4 {
+    margin-top: 0;
+    color: #00796b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.entry-mood {
+    font-weight: bold;
+    color: #004d40; /* Darker green */
+    background-color: #e0f2f1; /* Light background for mood tag */
+    padding: 4px 8px;
+    border-radius: 10px;
+}
+
+/* Add to style.css */
+.quick-replies {
+    display: flex;
+    gap: 8px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    flex-wrap: wrap; /* Allows buttons to wrap on smaller screens */
+}
+
+.quick-replies button {
+    background-color: #e0f7fa; /* Light background */
+    color: #00796b; /* Dark Teal text */
+    border: 1px solid #00796b;
+    padding: 6px 12px;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+    font-size: 0.9em;
+}
+
+.quick-replies button:hover {
+    background-color: #b2ebf2; /* Slightly darker on hover */
+    transform: translateY(-1px);
+}
+
+/* From the previous style.css */
+#journal-form textarea {
+    width: calc(100% - 20px); /* This makes it a block-level element */
+    /* ... other styles ... */
+    margin-bottom: 15px; /* Add some space below the text area */
+}
+
+/* Ensure your buttons also have margin above them if they are too close */
+#journal-form button {
+    /* Set display: block if you want the button to be full width */
+    /* display: block; */ 
+    margin-top: 10px; /* Add space above the button */
+    /* ... other styles ... */
+}
